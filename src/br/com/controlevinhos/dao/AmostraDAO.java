@@ -32,7 +32,7 @@ public class AmostraDAO {
             PreparedStatement comando = conexao.prepareStatement(sql)
         ) {
 
-            // Ignora o cabeçalho do CSV
+            
             leitor.readLine();
 
             String linha;
