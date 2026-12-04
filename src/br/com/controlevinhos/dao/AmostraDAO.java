@@ -58,6 +58,7 @@ public class AmostraDAO {
                 comando.addBatch();
                 total++;
 
+                
                 if (total % 500 == 0) {
                     comando.executeBatch();
                 }
